@@ -1,0 +1,13 @@
+{
+  "nome": "Vaso do Torno (demo)",
+  "altura_cm": 24,
+  "raio_base_cm": 5.5,
+  "raio_bojo_cm": 9.0,
+  "raio_boca_cm": 6.0,
+  "espessura_mm": 7,
+  "argila": "grês",
+  "esmalte": "tenmoku",
+  "cone": "6",
+  "pecas_lote": 12,
+  "potencia_forno_kw": 3.0
+}
